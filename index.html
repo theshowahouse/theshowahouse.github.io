@@ -266,8 +266,8 @@ Supporting principles:
         </h1>
 
         <p class="tagline">
-          Not a hotel.<br />
-          A home to remember.
+          <span class="tagline-main">A home to remember.</span>
+          <span class="tagline-sub">A private, traditional Japanese house.</span>
         </p>
 
         <a
@@ -531,6 +531,101 @@ Supporting principles:
       </article>
 
     </section>
+
+    <!-- Floor Plan -->
+
+    <section
+      class="floor-plan section"
+      id="floor-plan"
+      aria-labelledby="floor-plan-title"
+    >
+
+      <div class="floor-plan-copy">
+
+        <p class="eyebrow">
+          THE HOUSE AT A GLANCE
+        </p>
+
+        <h2 id="floor-plan-title">
+          Floor Plan
+        </h2>
+
+        <p>
+          Enjoy a traditional Japanese house with a six-tatami living room, a
+          four-and-a-half-tatami bedroom, a kitchen, a separate toilet, and a
+          shower room.
+        </p>
+
+        <p>
+          The house accommodates up to two guests. The grey-shaded host room is
+          reserved for the host and is not accessible to guests.
+        </p>
+
+        <p class="floor-plan-note">
+          Illustrative floor plan – Not to scale.
+        </p>
+
+      </div>
+
+      <figure class="floor-plan-figure">
+
+        <button
+          class="floor-plan-open"
+          type="button"
+          aria-haspopup="dialog"
+          aria-label="Open a larger view of the floor plan"
+        >
+          <picture>
+            <source
+              srcset="assets/showa_house_south_floor_plan.webp"
+              type="image/webp"
+            />
+            <img
+              src="assets/showa_house_south_floor_plan.png"
+              alt="Floor plan of The Showa House, a traditional private Japanese accommodation in Hirakata, Osaka, Japan."
+              width="1536"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+
+          <span class="floor-plan-zoom" aria-hidden="true">
+            Enlarge ↗
+          </span>
+        </button>
+
+        <figcaption>
+          Select the floor plan to see a larger view.
+        </figcaption>
+
+      </figure>
+
+    </section>
+
+    <dialog class="floor-plan-dialog" aria-label="Enlarged floor plan">
+      <button
+        class="floor-plan-close"
+        type="button"
+        aria-label="Close the enlarged floor plan"
+      >
+        Close ×
+      </button>
+
+      <picture>
+        <source
+          srcset="assets/showa_house_south_floor_plan.webp"
+          type="image/webp"
+        />
+        <img
+          src="assets/showa_house_south_floor_plan.png"
+          alt="Floor plan of The Showa House, a traditional private Japanese accommodation in Hirakata, Osaka, Japan."
+          width="1536"
+          height="1024"
+          decoding="async"
+        />
+      </picture>
+    </dialog>
 
     <!-- Seasons -->
 

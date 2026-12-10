@@ -29,3 +29,25 @@ if (menu && panel) {
     if (window.innerWidth > 900) closeMenu();
   });
 }
+
+const floorPlanOpen = document.querySelector('.floor-plan-open');
+const floorPlanDialog = document.querySelector('.floor-plan-dialog');
+const floorPlanClose = document.querySelector('.floor-plan-close');
+
+if (floorPlanOpen && floorPlanDialog && floorPlanClose) {
+  floorPlanOpen.addEventListener('click', () => {
+    floorPlanDialog.showModal();
+  });
+
+  floorPlanClose.addEventListener('click', () => {
+    floorPlanDialog.close();
+    floorPlanOpen.focus();
+  });
+
+  floorPlanDialog.addEventListener('click', (event) => {
+    if (event.target === floorPlanDialog) {
+      floorPlanDialog.close();
+      floorPlanOpen.focus();
+    }
+  });
+}
