@@ -1,6 +1,47 @@
 const menu = document.querySelector('.menu-button');
 const panel = document.querySelector('.nav-panel');
 
+const gaMeasurementId = 'G-9S9R03QQG8';
+
+if (typeof window.gtag !== 'function') {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function gtag() {
+    window.dataLayer.push(arguments);
+  };
+
+  const gaScript = document.createElement('script');
+  gaScript.async = true;
+  gaScript.src = `https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`;
+  document.head.append(gaScript);
+
+  window.gtag('js', new Date());
+  window.gtag('config', gaMeasurementId);
+}
+
+const getAirbnbButtonLocation = (link) => {
+  if (link.dataset.buttonLocation) return link.dataset.buttonLocation;
+  if (link.closest('.nav-panel')) return 'navigation';
+  if (link.closest('.hero')) return 'hero';
+  if (link.closest('.stay-essentials')) return 'stay_essentials';
+  if (link.closest('.floor-plan')) return 'floor_plan';
+  if (link.closest('.footer')) return 'footer';
+  return 'content';
+};
+
+document.addEventListener('click', (event) => {
+  if (!(event.target instanceof Element)) return;
+
+  const link = event.target.closest('a[href*="airbnb."]');
+  if (!link || typeof window.gtag !== 'function') return;
+
+  window.gtag('event', 'airbnb_click', {
+    page_path: `${window.location.pathname}${window.location.search}`,
+    button_location: getAirbnbButtonLocation(link),
+    link_url: link.href,
+    transport_type: 'beacon',
+  });
+});
+
 if (menu && panel) {
   const closeMenu = () => {
     panel.classList.remove('open');

@@ -195,6 +195,7 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .floor-plan-open img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
 .floor-plan-zoom{position:absolute;right:14px;bottom:14px;padding:8px 11px;border:1px solid rgba(255,255,255,.62);border-radius:2px;background:rgba(35,30,26,.74);color:#fff;font-size:10px;letter-spacing:.06em;box-shadow:0 4px 18px rgba(0,0,0,.16)}
 .floor-plan-figure figcaption{margin-top:11px;color:var(--muted);font-size:10.5px;line-height:1.5;letter-spacing:.03em;text-align:right}
+.floor-plan-action{grid-column:1/-1;padding-top:4px;text-align:center}
 .floor-plan-dialog{width:min(94vw,1500px);max-width:none;max-height:94vh;margin:auto;padding:48px 16px 16px;overflow:auto;border:1px solid rgba(255,255,255,.22);border-radius:3px;background:var(--paper2);box-shadow:0 20px 70px rgba(0,0,0,.42)}
 .floor-plan-dialog::backdrop{background:rgba(20,16,13,.84);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
 .floor-plan-dialog picture{display:block}
@@ -301,6 +302,10 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
 .footer-links{display:flex;justify-content:flex-end;gap:20px}
 .footer a{text-align:right;text-decoration:none}
 .footer small{grid-column:1/-1;padding-top:22px;border-top:1px solid #403832;color:#786e65}
+.footer-registration{grid-column:1/-1;display:flex;gap:5px 18px;flex-wrap:wrap;padding-top:20px;border-top:1px solid #403832;color:#8f8378}
+.footer .footer-registration span{margin:0;font-size:10px;line-height:1.5;letter-spacing:.025em}
+.footer .footer-registration span+span::before{content:"·";margin-right:18px;color:#625850}
+.footer-registration+small{padding-top:0;border-top:0}
 
 .subpage-header{position:relative;z-index:20;display:flex;align-items:center;justify-content:space-between;min-height:82px;padding:20px 4vw;border-bottom:1px solid var(--line);background:var(--paper2);color:var(--ink)}
 .wordmark{font-family:var(--serif);font-size:19px;letter-spacing:-.01em;text-decoration:none}
@@ -678,6 +683,7 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .overline,.eyebrow{font-size:9px;letter-spacing:.23em}
   .hero h1{margin:12px 0 14px;font-size:clamp(34px,10.8vw,46px);line-height:1.02;white-space:nowrap}
   .tagline,.story-tagline{font-size:19px}
+  .story-tagline .tagline-sub{font-size:11px;letter-spacing:-.015em}
   .button{width:100%;justify-content:center;padding:12px 14px}
   .stay-essentials-list{grid-template-columns:1fr}
   .stay-essentials-list li:nth-child(even){padding-left:0;border-left:0}
@@ -696,6 +702,8 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .floor-plan-copy .floor-plan-note{margin-top:22px;font-size:10px}
   .floor-plan-zoom{right:9px;bottom:9px;padding:7px 9px;font-size:9px}
   .floor-plan-figure figcaption{font-size:10px;text-align:left}
+  .floor-plan-action{padding-top:2px}
+  .floor-plan-action .button{width:auto}
   .floor-plan-dialog{width:96vw;max-height:92vh;padding:42px 8px 8px}
   .floor-plan-dialog img{max-height:calc(92vh - 50px)}
   .card-copy{padding:22px 20px 25px}
@@ -729,6 +737,10 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .footer>div strong{font-size:13.5px}
   .footer>div span{font-size:12px;line-height:1.6}
   .footer small{margin-top:10px;text-align:left}
+  .footer-registration{gap:3px;padding-top:18px;text-align:left}
+  .footer .footer-registration span{width:100%;font-size:10px}
+  .footer .footer-registration span+span::before{content:none}
+  .footer-registration+small{margin-top:0}
   .footer-links{flex-direction:column;gap:8px;margin-top:2px}
   .footer-links a[href="#top"]{font-size:12px}
   .nav-panel{left:15px;right:15px;min-width:0}
