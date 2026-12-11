@@ -890,6 +890,39 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
 .journal-featured-guide__copy>p:not(.journal-meta){color:#51483f;font-family:var(--serif);font-size:16px;line-height:1.75}
 .journal-featured-guide__cta{display:inline-block;margin-top:13px;font-size:11px;letter-spacing:.06em}
 
+/* Travel Guide — category-led editorial index */
+.travel-guide-index{display:flex;max-width:1180px;margin:0 auto 24px;padding:14px 18px;justify-content:center;gap:6px 10px;flex-wrap:wrap;border:1px solid var(--line);background:var(--paper2)}
+.travel-guide-index a{min-height:38px;padding:10px 14px;color:var(--ink);font-size:11px;font-weight:650;letter-spacing:.045em;text-decoration:none}
+.travel-guide-index a::after{margin-left:7px;color:var(--muted);content:"↓"}
+.travel-guide-section{padding:88px max(5vw,24px);scroll-margin-top:20px}
+.travel-guide-section--first{padding-top:72px}
+.travel-guide-section--tint{background:#e8dfd0}
+.travel-guide-section__heading{max-width:760px;margin:0 auto 40px;text-align:center}
+.travel-guide-section__heading .eyebrow{margin-bottom:12px}
+.travel-guide-section__heading h2{margin:0 0 15px;font-family:var(--serif);font-size:clamp(35px,4vw,52px);font-weight:500;line-height:1.08;letter-spacing:-.02em}
+.travel-guide-section__heading>p:last-child{max-width:620px;margin:0 auto;color:var(--muted);font-family:var(--serif);font-size:16px;line-height:1.75}
+.travel-guide-section .journal-card{min-width:0}
+.travel-guide-section .journal-card[id]{scroll-margin-top:28px}
+.journal-grid--three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.journal-grid--three .journal-card h2{font-size:23px}
+.journal-grid--three .journal-card-copy{padding:26px}
+.journal-card--lead{grid-column:1/-1}
+.journal-card--lead>a{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(310px,.65fr);height:100%}
+.journal-card--lead>a>img{width:100%;height:100%;min-height:390px;aspect-ratio:auto}
+.journal-card--lead .journal-card-copy{display:flex;align-items:flex-start;justify-content:center;flex-direction:column;padding:clamp(34px,5vw,64px)}
+.journal-card--lead h2{font-size:clamp(30px,3.4vw,46px)}
+.journal-card--landscape>a{grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr)}
+.journal-card-split-image{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-height:390px;overflow:hidden;background:var(--line)}
+.journal-card-split-image img{width:100%;height:100%;min-width:0;min-height:0;aspect-ratio:auto;object-fit:cover}
+.journal-card-split-image img:first-child{object-position:center 46%}
+.journal-card-split-image img:last-child{object-position:center}
+
+@media(hover:hover){
+  .travel-guide-index a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+  .travel-guide-section .journal-card{transition:background-color .2s ease,transform .2s ease}
+  .travel-guide-section .journal-card:hover{background:#f0e9de;transform:translateY(-3px)}
+}
+
 @media(max-width:900px){
   .stay-guide-hero,.stay-guide-section--split,.stay-guide-example,.home-guide-promo{grid-template-columns:1fr}
   .stay-guide-hero{grid-template-columns:minmax(0,1fr)}
@@ -900,6 +933,9 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .home-journal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .home-review-grid{grid-template-columns:1fr}
   .home-review-grid .review+.review{border-top:1px solid var(--line);border-left:0}
+  .journal-grid--three{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .journal-grid--three .journal-card:last-child{grid-column:1/-1;width:calc((100% - 22px)/2);justify-self:center}
+  .journal-card--lead>a,.journal-card--landscape>a{grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr)}
 }
 
 @media(max-width:700px){
@@ -935,6 +971,21 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .journal-featured-guide__link{grid-template-columns:1fr}
   .journal-featured-guide img{min-height:0;aspect-ratio:16/10}
   .journal-featured-guide__copy{padding:30px 24px 34px}
+  .travel-guide-index{margin:0 6.5vw 14px;padding:10px 8px;justify-content:center;flex-wrap:wrap}
+  .travel-guide-index a{min-height:34px;padding:8px 10px;white-space:nowrap}
+  .travel-guide-section{padding:68px 6.5vw}
+  .travel-guide-section--first{padding-top:58px}
+  .travel-guide-section__heading{margin-bottom:30px;text-align:left}
+  .travel-guide-section__heading>p:last-child{font-size:15px}
+  .journal-grid--three{grid-template-columns:1fr}
+  .journal-grid--three .journal-card:last-child{grid-column:auto;width:auto;justify-self:stretch}
+  .journal-grid--three .journal-card h2{font-size:25px}
+  .journal-grid--three .journal-card-copy{padding:28px 24px}
+  .journal-card--lead>a,.journal-card--landscape>a{display:block}
+  .journal-card--lead>a>img{height:auto;min-height:0;aspect-ratio:16/10}
+  .journal-card--lead .journal-card-copy{display:block;padding:30px 24px 34px}
+  .journal-card--lead h2{font-size:29px}
+  .journal-card-split-image{min-height:0;aspect-ratio:16/10}
   .home-journal{padding:76px 6.5vw 82px}
   .home-journal-grid{grid-template-columns:1fr}
   .home-journal-grid .journal-card h2{font-size:24px}
