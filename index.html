@@ -270,16 +270,22 @@ Supporting principles:
           <span class="tagline-sub">A private, traditional Japanese house between Kyoto and Osaka.</span>
         </p>
 
-        <a
-          class="button light"
-          href="https://www.airbnb.jp/rooms/9668171"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="View on Airbnb, opens in a new tab"
-        >
-          View on Airbnb
-          <span aria-hidden="true">↗</span>
-        </a>
+        <div class="hero-actions">
+          <a
+            class="button light"
+            href="https://www.airbnb.jp/rooms/9668171"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View on Airbnb, opens in a new tab"
+          >
+            View on Airbnb
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <a class="hero-room-tour-link" href="#room-tour">
+            Take a Room Tour <span aria-hidden="true">↓</span>
+          </a>
+        </div>
 
       </div>
 
@@ -358,6 +364,10 @@ Supporting principles:
         <p>
           We hope that the time you spend here becomes one of the memories
           you carry home from Japan.
+        </p>
+
+        <p class="story-room-tour-link">
+          <a href="#room-tour">Take a Room Tour <span aria-hidden="true">→</span></a>
         </p>
 
       </div>
@@ -529,6 +539,64 @@ Supporting principles:
         </div>
 
       </article>
+
+    </section>
+
+    <!-- Room Tour -->
+
+    <section
+      class="room-tour section"
+      id="room-tour"
+      aria-labelledby="room-tour-title"
+    >
+
+      <div class="room-tour-heading">
+        <p class="eyebrow">
+          STEP INSIDE
+        </p>
+
+        <h2 id="room-tour-title">
+          Take a Room Tour
+        </h2>
+
+        <p>
+          Step inside The Showa House and discover the quiet charm of a
+          traditional Japanese home between Kyoto and Osaka.
+        </p>
+      </div>
+
+      <div class="room-tour-player" data-youtube-id="rdedzRemeRs">
+        <button
+          class="room-tour-load"
+          type="button"
+          aria-label="Play the official room tour of The Showa House"
+        >
+          <img
+            src="assets/showa-house-room-tour-thumbnail.webp"
+            alt="Exterior of The Showa House shown in the official room tour"
+            width="1280"
+            height="720"
+            loading="lazy"
+            decoding="async"
+          />
+
+          <span class="room-tour-shade" aria-hidden="true"></span>
+
+          <span class="room-tour-play" aria-hidden="true">
+            <span class="room-tour-play-icon"></span>
+          </span>
+
+          <span class="room-tour-play-label" aria-hidden="true">
+            Play Room Tour
+          </span>
+        </button>
+
+        <noscript>
+          <p class="room-tour-noscript">
+            <a href="https://youtu.be/rdedzRemeRs">Watch the room tour on YouTube</a>
+          </p>
+        </noscript>
+      </div>
 
     </section>
 

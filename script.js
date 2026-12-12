@@ -42,6 +42,36 @@ document.addEventListener('click', (event) => {
   });
 });
 
+const roomTourPlayer = document.querySelector('.room-tour-player');
+const roomTourButton = roomTourPlayer?.querySelector('.room-tour-load');
+
+if (roomTourPlayer && roomTourButton) {
+  roomTourButton.addEventListener('click', () => {
+    const videoId = roomTourPlayer.dataset.youtubeId;
+    if (!videoId) return;
+
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'room_tour_play', {
+        page_path: `${window.location.pathname}${window.location.search}`,
+        button_location: 'home_room_tour',
+        video_id: videoId,
+        video_url: `https://youtu.be/${videoId}`,
+        transport_type: 'beacon',
+      });
+    }
+
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&playsinline=1&rel=0`;
+    iframe.title = 'Inside a Traditional Japanese House Between Kyoto and Osaka | The Showa House Room Tour';
+    iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    iframe.allowFullscreen = true;
+
+    roomTourPlayer.replaceChildren(iframe);
+    iframe.focus();
+  }, { once: true });
+}
+
 if (menu && panel) {
   const closeMenu = () => {
     panel.classList.remove('open');

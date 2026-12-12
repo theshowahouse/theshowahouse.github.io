@@ -132,6 +132,9 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .button{display:inline-flex;align-items:center;gap:12px;padding:12px 17px;border-radius:2px;font-size:11px;font-weight:650;letter-spacing:.015em;text-decoration:none}
 .button.light{background:rgba(255,252,246,.96);color:#342a22;text-shadow:none}
 .button.ink{background:var(--ink);color:var(--paper2)}
+.hero-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.hero-room-tour-link{color:#fff;font-size:11px;font-weight:650;letter-spacing:.035em;text-decoration:none;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero-room-tour-link:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
 .scroll-cue{position:absolute;z-index:3;right:3vw;bottom:5vh;color:#fff;font-size:11px;letter-spacing:.2em;text-decoration:none;writing-mode:vertical-rl}
 .scroll-cue::after{content:"";display:inline-block;width:1px;height:42px;margin-top:12px;background:rgba(255,255,255,.65)}
 
@@ -153,6 +156,8 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .story-closing{margin:42px auto 38px;padding:30px 7%;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--ink);font-family:var(--serif);font-size:clamp(20px,2vw,27px);line-height:1.5;text-align:center}
 .story-closing p{margin:0}
 .story-closing .story-tagline{color:var(--ink)}
+.story-copy .story-room-tour-link{margin:30px 0 0;text-align:center}
+.story-room-tour-link a{color:var(--ink);font-size:11px;font-weight:650;letter-spacing:.045em;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
 
 .stay-essentials{
   display:grid;
@@ -182,6 +187,26 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .card-copy{padding:31px}
 .card-copy h3{margin:7px 0 12px;font-family:var(--serif);font-size:clamp(21px,1.8vw,28px);line-height:1.18;font-weight:500;letter-spacing:-.015em}
 .card-copy p:last-child{margin-bottom:0;color:var(--muted);font-size:13.5px;line-height:1.65}
+
+.room-tour{background:#e8dfd0;scroll-margin-top:20px}
+.room-tour-heading{max-width:760px;margin:0 auto 44px;text-align:center}
+.room-tour-heading .eyebrow{margin:0 0 17px;color:var(--muted)}
+.room-tour-heading h2{margin:0 0 19px;font-family:var(--serif);font-size:clamp(33px,3.7vw,54px);font-weight:500;line-height:1.1;letter-spacing:-.02em}
+.room-tour-heading>p:last-child{max-width:650px;margin:0 auto;color:#51483f;font-family:var(--serif);font-size:16px;line-height:1.75}
+.room-tour-player{position:relative;max-width:1120px;margin:0 auto;overflow:hidden;border:1px solid rgba(41,36,30,.22);background:#1f1a16;box-shadow:0 18px 50px rgba(36,28,22,.12);aspect-ratio:16/9}
+.room-tour-load{position:relative;display:block;width:100%;height:100%;padding:0;overflow:hidden;border:0;background:#1f1a16;color:#fff;cursor:pointer}
+.room-tour-load img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease,filter .3s ease}
+.room-tour-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,15,10,.42),rgba(20,15,10,.04) 58%)}
+.room-tour-play{position:absolute;top:50%;left:50%;display:grid;width:78px;height:78px;place-items:center;border:1px solid rgba(255,255,255,.72);border-radius:50%;background:rgba(35,29,24,.76);box-shadow:0 8px 30px rgba(0,0,0,.3);transform:translate(-50%,-50%);transition:background-color .2s ease,transform .2s ease}
+.room-tour-play-icon{width:0;height:0;margin-left:5px;border-top:10px solid transparent;border-bottom:10px solid transparent;border-left:16px solid #fff}
+.room-tour-play-label{position:absolute;right:0;bottom:0;left:0;padding:26px;color:#fff;font-size:11px;font-weight:650;letter-spacing:.08em;text-align:center;text-shadow:0 2px 12px rgba(0,0,0,.55)}
+.room-tour-player iframe{display:block;width:100%;height:100%;border:0}
+.room-tour-noscript{position:absolute;right:0;bottom:0;left:0;margin:0;padding:12px;background:rgba(20,15,10,.8);text-align:center}
+.room-tour-noscript a{color:#fff}
+@media(hover:hover){
+  .room-tour-load:hover img{filter:brightness(.94);transform:scale(1.012)}
+  .room-tour-load:hover .room-tour-play{background:rgba(130,67,43,.92);transform:translate(-50%,-50%) scale(1.04)}
+}
 
 .floor-plan{display:grid;grid-template-columns:minmax(240px,.62fr) minmax(0,1.38fr);gap:6vw;align-items:center;background:var(--paper2)}
 .floor-plan-copy{max-width:480px}
@@ -688,6 +713,8 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .tagline,.story-tagline{font-size:19px}
   .story-tagline .tagline-sub{font-size:11px;letter-spacing:-.015em}
   .button{width:100%;justify-content:center;padding:12px 14px}
+  .hero-actions{align-items:flex-start;flex-direction:column;gap:13px}
+  .hero-room-tour-link{padding:5px 0;font-size:10.5px}
   .stay-essentials-list{grid-template-columns:1fr}
   .stay-essentials-list li:nth-child(even){padding-left:0;border-left:0}
   .scroll-cue{display:none}
@@ -699,6 +726,13 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .story-copy p{margin-bottom:16px}
   .story-closing{margin:32px auto 30px;padding:27px 4%;font-size:20px}
   .house-grid{display:flex;flex-direction:column;gap:14px;padding-bottom:82px}
+  .room-tour{padding-top:74px;padding-bottom:74px}
+  .room-tour-heading{margin-bottom:30px;text-align:left}
+  .room-tour-heading h2{margin-bottom:16px;font-size:clamp(29px,8.7vw,38px)}
+  .room-tour-heading>p:last-child{font-size:14px;line-height:1.72}
+  .room-tour-play{width:62px;height:62px}
+  .room-tour-play-icon{border-top-width:8px;border-bottom-width:8px;border-left-width:13px}
+  .room-tour-play-label{padding:17px;font-size:9.5px}
   .floor-plan{gap:31px;padding-top:74px;padding-bottom:74px}
   .floor-plan-copy h2{margin-bottom:20px;font-size:clamp(29px,8.7vw,38px)}
   .floor-plan-copy>p:not(.eyebrow){font-size:13px;line-height:1.78}
