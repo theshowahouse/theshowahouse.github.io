@@ -1605,7 +1605,9 @@ h2.eyebrow{margin:0;font-family:var(--sans);font-size:11.5px;line-height:1.4;let
 /* Latest room-tour and floor-plan presentation */
 .utility-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;width:100%;margin:34px 0 0;padding-top:28px;border-top:1px solid var(--line)}
 .feature-card--wide>img{height:100%}
+.feature-card--wide>.card-copy,.feature-card--utility{min-width:0}
 .feature-card--utility{border:0;background:transparent}
+.feature-card--utility>img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .feature-card--utility .card-copy{padding:18px 4px 0}
 .feature-card--utility .card-copy h3{font-size:clamp(18px,1.45vw,23px)}
 
@@ -1634,6 +1636,7 @@ h2.eyebrow{margin:0;font-family:var(--sans);font-size:11.5px;line-height:1.4;let
 .floor-plan-action{grid-area:action;padding-top:4px;text-align:center}
 
 @media(max-width:900px){
+  .utility-grid{grid-template-columns:minmax(0,260px);justify-content:center;gap:18px;width:100%;margin-top:28px;padding-top:24px}
   .tour-plan{display:block}
   .room-tour,.floor-plan{display:block}
   .tour-plan .room-tour .section-heading{margin:0 auto 34px}
