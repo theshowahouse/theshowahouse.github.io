@@ -132,6 +132,8 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .button{display:inline-flex;align-items:center;gap:12px;padding:12px 17px;border-radius:2px;font-size:11px;font-weight:650;letter-spacing:.015em;text-decoration:none}
 .button.light{background:rgba(255,252,246,.96);color:#342a22;text-shadow:none}
 .button.ink{background:var(--ink);color:var(--paper2)}
+a.button[href*="airbnb."],a.nav-book[href*="airbnb."]{background:#993F30;color:#fff}
+a.button[href*="airbnb."]:hover,a.nav-book[href*="airbnb."]:hover{background:#7D3226;color:#fff}
 .hero-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .hero-room-tour-link{color:#fff;font-size:11px;font-weight:650;letter-spacing:.035em;text-decoration:none;text-shadow:0 2px 18px rgba(0,0,0,.45)}
 .hero-room-tour-link:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
@@ -225,12 +227,17 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 body:has(.floor-plan-dialog[open]){overflow:hidden}
 
 .seasons{background:var(--paper2)}
-.season-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.season-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .season{position:relative;margin:0;overflow:hidden}
-.season img{aspect-ratio:16/10;object-fit:cover;transition:transform .7s ease}
+.season img{aspect-ratio:4/3;object-fit:cover;transition:transform .7s ease}
 .season:hover img{transform:scale(1.025)}
-.season figcaption{position:absolute;left:0;right:0;bottom:0;padding:54px 27px 23px;color:#fff;background:linear-gradient(transparent,rgba(20,15,10,.74))}
-.season figcaption strong{display:block;font-family:var(--serif);font-size:25px;font-weight:500}
+.season figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 20px 18px;color:#fff;background:linear-gradient(transparent,rgba(20,15,10,.74))}
+.season figcaption::before{display:block;margin-bottom:2px;font-size:9px;font-weight:650;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.season:nth-child(1) figcaption::before{content:"Spring"}
+.season:nth-child(2) figcaption::before{content:"Summer"}
+.season:nth-child(3) figcaption::before{content:"Autumn"}
+.season:nth-child(4) figcaption::before{content:"Winter"}
+.season figcaption strong{display:block;font-family:var(--serif);font-size:21px;font-weight:500}
 .season figcaption span{font-size:11px;opacity:.95}
 
 .hosts{display:grid;grid-template-columns:1.15fr .85fr;gap:6.5vw;align-items:center}
@@ -302,11 +309,12 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
 .all-guest-reviews-source{margin:38px 0 0;font-size:11px;letter-spacing:.035em;text-align:center}
 .all-guest-reviews-source a{text-underline-offset:5px}
 
-.hirakata{display:grid;grid-template-columns:1.25fr .75fr;background:#e8dfd0}
-.hirakata-photo img{height:100%;min-height:650px;object-fit:cover}
-.hirakata-copy{align-self:center;padding:88px 6vw}
-.hirakata-copy>.eyebrow{margin-bottom:24px}
+.hirakata{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:1200px;margin:0 auto;background:#e8dfd0}
+.hirakata-photo img{height:100%;aspect-ratio:16/10;object-fit:cover}
+.hirakata-copy{align-self:center;padding:48px 5vw}
+.hirakata-copy>.eyebrow{margin:0 0 17px}
 .hirakata-copy>p:not(.eyebrow){color:#51483f;font-size:15px;line-height:1.78}
+.hirakata-copy .text-link{display:inline-block;margin-top:24px;text-align:left}
 
 .night-cta{position:relative;min-height:540px;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#fff;text-align:center}
 .night-cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
@@ -637,13 +645,14 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .section{padding:82px 7vw}
   .stay-essentials{grid-template-columns:1fr;gap:35px;padding:60px 7vw}
   .house-grid,.season-grid,.review-grid,.hosts,.hirakata{grid-template-columns:1fr}
+  .season-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .feature-card--large,.feature-card--wide{display:flex;grid-column:auto;flex-direction:column;height:auto;min-height:0;overflow:visible}
   .feature-card--large img,.feature-card--wide img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;flex:0 0 auto}
   .floor-plan{grid-template-columns:1fr;gap:42px}
   .floor-plan-copy{max-width:680px}
   .hosts{gap:42px}
   .review+.review{border-left:0;border-top:1px solid var(--line)}
-  .hirakata-photo img{min-height:430px;max-height:62vh}
+  .hirakata-photo img{height:auto;min-height:0;max-height:none;aspect-ratio:16/10}
   .footer{grid-template-columns:1fr;gap:16px;text-align:center}
   .footer p{text-align:center}
   .footer-links{justify-content:center}
@@ -742,9 +751,9 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .section-heading--label{margin-bottom:25px}
   .season-grid{gap:12px}
   .season img{aspect-ratio:4/3}
-  .season figcaption{padding:39px 18px 16px}
-  .season figcaption strong{font-size:21px}
-  .season figcaption span{font-size:11px}
+  .season figcaption{padding:34px 14px 13px}
+  .season figcaption strong{font-size:18px}
+  .season figcaption span{font-size:10px}
   .hosts{gap:26px}
   .hosts h2{margin-bottom:20px;font-size:clamp(28px,8.3vw,36px)}
   .host-signature{margin-top:29px;padding-top:18px;font-size:11px}
@@ -755,8 +764,8 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .review p{margin-bottom:27px;font-size:16px;line-height:1.58}
   .review footer{font-size:11px}
   .text-link{margin-top:29px;font-size:11px}
-  .hirakata-photo img{min-height:360px;height:48vh}
-  .hirakata-copy{padding:60px 6.5vw 64px}
+  .hirakata-photo img{height:auto;min-height:0;aspect-ratio:16/10}
+  .hirakata-copy{padding:42px 6.5vw 48px}
   .night-cta{min-height:520px;align-items:stretch}
   .night-cta>img{object-position:50% 62%;transform:scale(1.12)}
   .night-overlay{background:linear-gradient(180deg,rgba(10,12,10,.20) 0%,rgba(10,12,10,.24) 48%,rgba(10,12,10,.52) 100%)}
@@ -1644,4 +1653,67 @@ h2.eyebrow{margin:0;font-family:var(--sans);font-size:11.5px;line-height:1.4;let
   .floor-plan-copy{max-width:680px;margin-bottom:34px}
   .floor-plan-details{margin-top:24px}
   .floor-plan-action{margin-top:34px}
+}
+
+/* Homepage content-width and image-size limits */
+@media(min-width:901px){
+  .stay-essentials,.house-grid,.tour-plan,.seasons,.hosts,.hirakata,.night-cta{
+    width:calc(100% - 48px);
+    max-width:1120px;
+    margin-inline:auto;
+  }
+
+  .house-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:40px;
+    padding:80px 0;
+  }
+  .feature-card--large{grid-template-columns:minmax(0,58fr) minmax(0,42fr)}
+  .feature-card--large>img{width:100%;max-width:650px;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .feature-card--large>.card-copy{align-self:center}
+  .house-grid>.feature-card:not(.feature-card--large):not(.feature-card--wide)>img{width:100%;max-width:540px;height:auto;aspect-ratio:4/3}
+  .feature-card--wide{grid-template-columns:minmax(0,49fr) minmax(0,51fr);align-items:start}
+  .feature-card--wide>img{width:100%;max-width:550px;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .utility-grid{grid-template-columns:repeat(2,minmax(0,250px));justify-content:space-between}
+  .feature-card--utility>img{max-width:250px}
+
+  .tour-plan{
+    grid-template-columns:repeat(2,minmax(0,540px));
+    column-gap:40px;
+    padding:80px 0;
+  }
+  .room-tour-player,.floor-plan-figure{width:100%;max-width:540px}
+
+  .seasons{padding:76px 0}
+  .season-grid{grid-template-columns:repeat(4,minmax(0,260px));gap:26px;justify-content:space-between}
+  .season{max-width:260px}
+
+  .hosts{grid-template-columns:450px minmax(0,1fr);gap:64px;padding:80px 0}
+  .hosts-image{width:100%;max-width:450px}
+
+  .hirakata{grid-template-columns:550px minmax(0,1fr)}
+  .hirakata-photo{width:100%;max-width:550px}
+
+  .night-cta{min-height:380px}
+  .home-journal-grid,.home-journal-more,.home-review-grid{max-width:1120px}
+}
+
+@media(max-width:900px){
+  .stay-essentials,.house-grid,.tour-plan,.seasons,.hosts,.hirakata,.night-cta{
+    width:calc(100% - 32px);
+    max-width:1120px;
+    margin-inline:auto;
+  }
+  .house-grid,.tour-plan,.seasons,.hosts{padding-right:0;padding-left:0}
+  .feature-card--large>img{width:100%;max-width:650px;height:auto;aspect-ratio:4/3;object-fit:cover;margin-inline:auto}
+  .house-grid>.feature-card:not(.feature-card--large):not(.feature-card--wide)>img{width:100%;max-width:540px;height:auto;aspect-ratio:4/3;margin-inline:auto}
+  .feature-card--wide>img{width:100%;max-width:550px;height:auto;aspect-ratio:4/3;object-fit:cover;margin-inline:auto}
+  .feature-card--utility>img{max-width:250px}
+  .room-tour-player,.floor-plan-figure{width:100%;max-width:540px;margin-inline:auto}
+  .season-grid{grid-template-columns:repeat(2,minmax(0,260px));justify-content:center}
+  .season{width:100%;max-width:260px}
+  .hosts-image{width:100%;max-width:450px;margin-inline:auto}
+  .hirakata-photo{width:100%;max-width:550px;margin-inline:auto}
+  .night-cta,.night-copy--button-only{min-height:360px}
+  .home-journal-grid,.home-journal-more,.home-review-grid{max-width:1120px}
 }
