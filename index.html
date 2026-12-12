@@ -536,15 +536,13 @@ Supporting principles:
             of home.
           </p>
 
-        </div>
+          <div class="utility-grid" aria-label="Shower and washroom facilities">
 
-      </article>
-
-      <article class="feature-card">
+      <article class="feature-card feature-card--utility">
 
         <img
           src="assets/showa-house-bathroom-current.webp"
-          alt="Private bathroom at The Showa House with a bathtub and hand shower"
+          alt="Shower-only bathroom at The Showa House, with a hand shower beside the existing bathtub"
           width="1800"
           height="1350"
           loading="lazy"
@@ -554,23 +552,23 @@ Supporting principles:
         <div class="card-copy">
 
           <p class="eyebrow">
-            BATH
+            SHOWER
           </p>
 
           <h3>
-            A private place to unwind.
+            A private place to refresh.
           </h3>
 
           <p>
-            A simple Japanese bathroom with a bathtub and hand shower,
-            reserved for your group.
+            A simple, traditional Japanese bathroom for your exclusive use.
+            Please use the shower only, as the bathtub is not available for bathing.
           </p>
 
         </div>
 
       </article>
 
-      <article class="feature-card">
+      <article class="feature-card feature-card--utility">
 
         <img
           src="assets/showa-house-toilet-washbasin-current.webp"
@@ -592,8 +590,15 @@ Supporting principles:
           </h3>
 
           <p>
-            A separate toilet and washbasin are available inside the house.
+            A separate toilet and washbasin are available inside the house. The
+            toilet is a traditional flush toilet without a bidet function (Washlet).
           </p>
+
+        </div>
+
+      </article>
+
+          </div>
 
         </div>
 
@@ -603,13 +608,14 @@ Supporting principles:
 
     <!-- Room Tour -->
 
+    <div class="tour-plan section">
+
     <section
-      class="room-tour section"
-      id="room-tour"
+      class="room-tour"
       aria-labelledby="room-tour-title"
     >
 
-      <div class="section-heading centered">
+      <div class="section-heading centered" id="room-tour">
         <p class="eyebrow">
           STEP INSIDE
         </p>
@@ -662,12 +668,11 @@ Supporting principles:
     <!-- Floor Plan -->
 
     <section
-      class="floor-plan section"
-      id="floor-plan"
+      class="floor-plan"
       aria-labelledby="floor-plan-title"
     >
 
-      <div class="floor-plan-copy">
+      <div class="floor-plan-copy" id="floor-plan">
 
         <p class="eyebrow">
           THE HOUSE AT A GLANCE
@@ -683,15 +688,6 @@ Supporting principles:
           shower room.
         </p>
 
-        <p>
-          The house accommodates up to two guests. The grey-shaded host room is
-          reserved for the host and is not accessible to guests.
-        </p>
-
-        <p class="floor-plan-note">
-          Illustrative floor plan – Not to scale.
-        </p>
-
       </div>
 
       <figure class="floor-plan-figure">
@@ -704,15 +700,14 @@ Supporting principles:
         >
           <picture>
             <source
-              srcset="assets/showa_house_south_floor_plan.webp"
+              srcset="assets/IMG_7564.webp"
               type="image/webp"
             />
             <img
-              src="assets/showa_house_south_floor_plan.png"
+              src="assets/IMG_7564.webp"
               alt="Floor plan of The Showa House, a traditional private Japanese accommodation in Hirakata, Osaka, Japan."
-              width="1536"
-              height="1024"
-              loading="lazy"
+              width="1248"
+              height="832"
               decoding="async"
             />
           </picture>
@@ -727,6 +722,17 @@ Supporting principles:
         </figcaption>
 
       </figure>
+
+      <div class="floor-plan-details">
+        <p>
+          The house accommodates up to two guests. The grey-shaded host room is
+          reserved for the host and is not accessible to guests.
+        </p>
+
+        <p class="floor-plan-note">
+          Illustrative floor plan – Not to scale.
+        </p>
+      </div>
 
       <div class="floor-plan-action">
         <a
@@ -743,6 +749,8 @@ Supporting principles:
 
     </section>
 
+    </div>
+
     <dialog class="floor-plan-dialog" aria-label="Enlarged floor plan">
       <button
         class="floor-plan-close"
@@ -754,14 +762,14 @@ Supporting principles:
 
       <picture>
         <source
-          srcset="assets/showa_house_south_floor_plan.webp"
+          srcset="assets/IMG_7564.webp"
           type="image/webp"
         />
         <img
-          src="assets/showa_house_south_floor_plan.png"
+          src="assets/IMG_7564.webp"
           alt="Floor plan of The Showa House, a traditional private Japanese accommodation in Hirakata, Osaka, Japan."
-          width="1536"
-          height="1024"
+          width="1248"
+          height="832"
           decoding="async"
         />
       </picture>
