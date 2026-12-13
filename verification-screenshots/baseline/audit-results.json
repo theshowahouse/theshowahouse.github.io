@@ -93,7 +93,7 @@
       "screenshot": "verification-screenshots/current/home-390.png",
       "screenshot_size": {
         "width": 390,
-        "height": 13003
+        "height": 13010
       }
     },
     {
@@ -189,7 +189,7 @@
       "screenshot": "verification-screenshots/current/home-768.png",
       "screenshot_size": {
         "width": 753,
-        "height": 13221
+        "height": 13205
       }
     },
     {
@@ -285,7 +285,7 @@
       "screenshot": "verification-screenshots/current/home-1440.png",
       "screenshot_size": {
         "width": 1425,
-        "height": 9384
+        "height": 9369
       }
     },
     {
@@ -369,7 +369,7 @@
       "screenshot": "verification-screenshots/current/a-week-390.png",
       "screenshot_size": {
         "width": 390,
-        "height": 10130
+        "height": 10132
       }
     },
     {
@@ -537,7 +537,7 @@
       "screenshot": "verification-screenshots/current/a-week-1440.png",
       "screenshot_size": {
         "width": 1425,
-        "height": 8198
+        "height": 8167
       }
     }
   ],

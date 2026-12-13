@@ -135,8 +135,8 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 a.button[href*="airbnb."],a.nav-book[href*="airbnb."]{background:#993F30;color:#fff}
 a.button[href*="airbnb."]:hover,a.nav-book[href*="airbnb."]:hover{background:#7D3226;color:#fff}
 .hero-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.hero-room-tour-link{color:#fff;font-size:11px;font-weight:650;letter-spacing:.035em;text-decoration:none;text-shadow:0 2px 18px rgba(0,0,0,.45)}
-.hero-room-tour-link:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.hero-room-tour-link{display:inline-flex;min-height:42px;align-items:center;justify-content:center;gap:9px;padding:11px 17px;border:1px solid rgba(255,255,255,.82);border-radius:2px;color:#fff;font-size:11px;font-weight:650;letter-spacing:.035em;text-decoration:none;text-shadow:0 2px 18px rgba(0,0,0,.45);transition:background-color .2s ease,border-color .2s ease}
+.hero-room-tour-link:hover{border-color:#fff;background:rgba(255,255,255,.12)}
 .scroll-cue{position:absolute;z-index:3;right:3vw;bottom:5vh;color:#fff;font-size:11px;letter-spacing:.2em;text-decoration:none;writing-mode:vertical-rl}
 .scroll-cue::after{content:"";display:inline-block;width:1px;height:42px;margin-top:12px;background:rgba(255,255,255,.65)}
 
@@ -719,7 +719,7 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
   .story-tagline .tagline-sub{font-size:11px;letter-spacing:-.015em}
   .button{width:100%;justify-content:center;padding:12px 14px}
   .hero-actions{align-items:flex-start;flex-direction:column;gap:13px}
-  .hero-room-tour-link{padding:5px 0;font-size:10.5px}
+  .hero-room-tour-link{min-height:40px;padding:9px 14px;font-size:10.5px}
   .stay-essentials-list{grid-template-columns:1fr}
   .stay-essentials-list li:nth-child(even){padding-left:0;border-left:0}
   .scroll-cue{display:none}
