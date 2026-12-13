@@ -1,0 +1,551 @@
+{
+  "browser_cases": [
+    {
+      "page": "home",
+      "path": "/",
+      "viewport": 390,
+      "checks": [
+        {
+          "name": "horizontal_scroll",
+          "status": "pass",
+          "detail": "page 390px / viewport 390px",
+          "category": "browser"
+        },
+        {
+          "name": "image_loading",
+          "status": "pass",
+          "detail": "broken: none",
+          "category": "browser"
+        },
+        {
+          "name": "image_aspect_ratio",
+          "status": "pass",
+          "detail": "suspect: none",
+          "category": "browser"
+        },
+        {
+          "name": "text_clipping",
+          "status": "pass",
+          "detail": "clipped: none",
+          "category": "browser"
+        },
+        {
+          "name": "airbnb_links",
+          "status": "pass",
+          "detail": "5 link(s); invalid: none",
+          "category": "browser"
+        },
+        {
+          "name": "ga4_tag",
+          "status": "pass",
+          "detail": "{\"script\": true, \"config\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "mobile_menu",
+          "status": "pass",
+          "detail": "{\"applicable\": true, \"opened\": true, \"closed\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "hero_full_bleed",
+          "status": "pass",
+          "detail": "{\"left\": 0, \"width\": 390, \"height\": 742.72}",
+          "category": "browser"
+        },
+        {
+          "name": "night_full_bleed",
+          "status": "pass",
+          "detail": "{\"left\": 0, \"width\": 390, \"height\": 360}",
+          "category": "browser"
+        },
+        {
+          "name": "interior_photo_margins",
+          "status": "pass",
+          "detail": "widths: [356, 356, 356, 356, 250, 250]",
+          "category": "browser"
+        },
+        {
+          "name": "floor_plan_dialog",
+          "status": "pass",
+          "detail": "{\"applicable\": true, \"opened\": true, \"closed\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "room_tour_button",
+          "status": "pass",
+          "detail": "{\"applicable\": true, \"loaded\": true, \"src\": \"https://www.youtube-nocookie.com/embed/rdedzRemeRs?autoplay=1&playsinline=1&rel=0\"}",
+          "category": "browser"
+        },
+        {
+          "name": "javascript_errors",
+          "status": "pass",
+          "detail": "0 uncaught exception(s)",
+          "category": "browser"
+        },
+        {
+          "name": "visual_layout",
+          "status": "manual",
+          "detail": "review the saved full-page screenshot",
+          "category": "browser"
+        }
+      ],
+      "screenshot": "verification-screenshots/current/home-390.png",
+      "screenshot_size": {
+        "width": 390,
+        "height": 13003
+      }
+    },
+    {
+      "page": "home",
+      "path": "/",
+      "viewport": 768,
+      "checks": [
+        {
+          "name": "horizontal_scroll",
+          "status": "pass",
+          "detail": "page 753px / viewport 753px",
+          "category": "browser"
+        },
+        {
+          "name": "image_loading",
+          "status": "pass",
+          "detail": "broken: none",
+          "category": "browser"
+        },
+        {
+          "name": "image_aspect_ratio",
+          "status": "pass",
+          "detail": "suspect: none",
+          "category": "browser"
+        },
+        {
+          "name": "text_clipping",
+          "status": "pass",
+          "detail": "clipped: none",
+          "category": "browser"
+        },
+        {
+          "name": "airbnb_links",
+          "status": "pass",
+          "detail": "5 link(s); invalid: none",
+          "category": "browser"
+        },
+        {
+          "name": "ga4_tag",
+          "status": "pass",
+          "detail": "{\"script\": true, \"config\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "mobile_menu",
+          "status": "pass",
+          "detail": "{\"applicable\": true, \"opened\": true, \"closed\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "hero_full_bleed",
+          "status": "pass",
+          "detail": "{\"left\": 0, \"width\": 753, \"height\": 880.63}",
+          "category": "browser"
+        },
+        {
+          "name": "night_full_bleed",
+          "status": "pass",
+          "detail": "{\"left\": 0, \"width\": 753, \"height\": 360}",
+          "category": "browser"
+        },
+        {
+          "name": "interior_photo_margins",
+          "status": "pass",
+          "detail": "widths: [650, 540, 540, 550, 250, 250]",
+          "category": "browser"
+        },
+        {
+          "name": "floor_plan_dialog",
+          "status": "pass",
+          "detail": "{\"applicable\": true, \"opened\": true, \"closed\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "room_tour_button",
+          "status": "pass",
+          "detail": "{\"applicable\": true, \"loaded\": true, \"src\": \"https://www.youtube-nocookie.com/embed/rdedzRemeRs?autoplay=1&playsinline=1&rel=0\"}",
+          "category": "browser"
+        },
+        {
+          "name": "javascript_errors",
+          "status": "pass",
+          "detail": "0 uncaught exception(s)",
+          "category": "browser"
+        },
+        {
+          "name": "visual_layout",
+          "status": "manual",
+          "detail": "review the saved full-page screenshot",
+          "category": "browser"
+        }
+      ],
+      "screenshot": "verification-screenshots/current/home-768.png",
+      "screenshot_size": {
+        "width": 753,
+        "height": 13221
+      }
+    },
+    {
+      "page": "home",
+      "path": "/",
+      "viewport": 1440,
+      "checks": [
+        {
+          "name": "horizontal_scroll",
+          "status": "pass",
+          "detail": "page 1425px / viewport 1425px",
+          "category": "browser"
+        },
+        {
+          "name": "image_loading",
+          "status": "pass",
+          "detail": "broken: none",
+          "category": "browser"
+        },
+        {
+          "name": "image_aspect_ratio",
+          "status": "pass",
+          "detail": "suspect: none",
+          "category": "browser"
+        },
+        {
+          "name": "text_clipping",
+          "status": "pass",
+          "detail": "clipped: none",
+          "category": "browser"
+        },
+        {
+          "name": "airbnb_links",
+          "status": "pass",
+          "detail": "5 link(s); invalid: none",
+          "category": "browser"
+        },
+        {
+          "name": "ga4_tag",
+          "status": "pass",
+          "detail": "{\"script\": true, \"config\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "mobile_menu",
+          "status": "manual",
+          "detail": "not applicable at this width",
+          "category": "browser"
+        },
+        {
+          "name": "hero_full_bleed",
+          "status": "pass",
+          "detail": "{\"left\": 0, \"width\": 1425, \"height\": 774}",
+          "category": "browser"
+        },
+        {
+          "name": "night_full_bleed",
+          "status": "pass",
+          "detail": "{\"left\": 0, \"width\": 1425, \"height\": 380}",
+          "category": "browser"
+        },
+        {
+          "name": "interior_photo_margins",
+          "status": "pass",
+          "detail": "widths: [648.44, 538, 538, 547.81, 246.09, 246.09]",
+          "category": "browser"
+        },
+        {
+          "name": "floor_plan_dialog",
+          "status": "pass",
+          "detail": "{\"applicable\": true, \"opened\": true, \"closed\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "room_tour_button",
+          "status": "pass",
+          "detail": "{\"applicable\": true, \"loaded\": true, \"src\": \"https://www.youtube-nocookie.com/embed/rdedzRemeRs?autoplay=1&playsinline=1&rel=0\"}",
+          "category": "browser"
+        },
+        {
+          "name": "javascript_errors",
+          "status": "pass",
+          "detail": "0 uncaught exception(s)",
+          "category": "browser"
+        },
+        {
+          "name": "visual_layout",
+          "status": "manual",
+          "detail": "review the saved full-page screenshot",
+          "category": "browser"
+        }
+      ],
+      "screenshot": "verification-screenshots/current/home-1440.png",
+      "screenshot_size": {
+        "width": 1425,
+        "height": 9384
+      }
+    },
+    {
+      "page": "a-week",
+      "path": "/a-week-in-japan.html",
+      "viewport": 390,
+      "checks": [
+        {
+          "name": "horizontal_scroll",
+          "status": "pass",
+          "detail": "page 390px / viewport 390px",
+          "category": "browser"
+        },
+        {
+          "name": "image_loading",
+          "status": "pass",
+          "detail": "broken: none",
+          "category": "browser"
+        },
+        {
+          "name": "image_aspect_ratio",
+          "status": "pass",
+          "detail": "suspect: none",
+          "category": "browser"
+        },
+        {
+          "name": "text_clipping",
+          "status": "pass",
+          "detail": "clipped: none",
+          "category": "browser"
+        },
+        {
+          "name": "airbnb_links",
+          "status": "pass",
+          "detail": "2 link(s); invalid: none",
+          "category": "browser"
+        },
+        {
+          "name": "ga4_tag",
+          "status": "pass",
+          "detail": "{\"script\": true, \"config\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "mobile_menu",
+          "status": "pass",
+          "detail": "{\"applicable\": true, \"opened\": true, \"closed\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "week_content_width",
+          "status": "pass",
+          "detail": "actual 358px / max 390px",
+          "category": "browser"
+        },
+        {
+          "name": "week_map_width",
+          "status": "pass",
+          "detail": "actual 346.31px / max 390px",
+          "category": "browser"
+        },
+        {
+          "name": "week_title_size",
+          "status": "pass",
+          "detail": "actual 40px / allowed 36-44px",
+          "category": "browser"
+        },
+        {
+          "name": "javascript_errors",
+          "status": "pass",
+          "detail": "0 uncaught exception(s)",
+          "category": "browser"
+        },
+        {
+          "name": "visual_layout",
+          "status": "manual",
+          "detail": "review the saved full-page screenshot",
+          "category": "browser"
+        }
+      ],
+      "screenshot": "verification-screenshots/current/a-week-390.png",
+      "screenshot_size": {
+        "width": 390,
+        "height": 10130
+      }
+    },
+    {
+      "page": "a-week",
+      "path": "/a-week-in-japan.html",
+      "viewport": 768,
+      "checks": [
+        {
+          "name": "horizontal_scroll",
+          "status": "pass",
+          "detail": "page 753px / viewport 753px",
+          "category": "browser"
+        },
+        {
+          "name": "image_loading",
+          "status": "pass",
+          "detail": "broken: none",
+          "category": "browser"
+        },
+        {
+          "name": "image_aspect_ratio",
+          "status": "pass",
+          "detail": "suspect: none",
+          "category": "browser"
+        },
+        {
+          "name": "text_clipping",
+          "status": "pass",
+          "detail": "clipped: none",
+          "category": "browser"
+        },
+        {
+          "name": "airbnb_links",
+          "status": "pass",
+          "detail": "2 link(s); invalid: none",
+          "category": "browser"
+        },
+        {
+          "name": "ga4_tag",
+          "status": "pass",
+          "detail": "{\"script\": true, \"config\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "mobile_menu",
+          "status": "pass",
+          "detail": "{\"applicable\": true, \"opened\": true, \"closed\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "week_content_width",
+          "status": "pass",
+          "detail": "actual 721px / max 753px",
+          "category": "browser"
+        },
+        {
+          "name": "week_map_width",
+          "status": "pass",
+          "detail": "actual 500px / max 500px",
+          "category": "browser"
+        },
+        {
+          "name": "week_title_size",
+          "status": "pass",
+          "detail": "actual 44px / allowed 40-44px",
+          "category": "browser"
+        },
+        {
+          "name": "javascript_errors",
+          "status": "pass",
+          "detail": "0 uncaught exception(s)",
+          "category": "browser"
+        },
+        {
+          "name": "visual_layout",
+          "status": "manual",
+          "detail": "review the saved full-page screenshot",
+          "category": "browser"
+        }
+      ],
+      "screenshot": "verification-screenshots/current/a-week-768.png",
+      "screenshot_size": {
+        "width": 753,
+        "height": 10655
+      }
+    },
+    {
+      "page": "a-week",
+      "path": "/a-week-in-japan.html",
+      "viewport": 1440,
+      "checks": [
+        {
+          "name": "horizontal_scroll",
+          "status": "pass",
+          "detail": "page 1425px / viewport 1425px",
+          "category": "browser"
+        },
+        {
+          "name": "image_loading",
+          "status": "pass",
+          "detail": "broken: none",
+          "category": "browser"
+        },
+        {
+          "name": "image_aspect_ratio",
+          "status": "pass",
+          "detail": "suspect: none",
+          "category": "browser"
+        },
+        {
+          "name": "text_clipping",
+          "status": "pass",
+          "detail": "clipped: none",
+          "category": "browser"
+        },
+        {
+          "name": "airbnb_links",
+          "status": "pass",
+          "detail": "2 link(s); invalid: none",
+          "category": "browser"
+        },
+        {
+          "name": "ga4_tag",
+          "status": "pass",
+          "detail": "{\"script\": true, \"config\": true}",
+          "category": "browser"
+        },
+        {
+          "name": "mobile_menu",
+          "status": "manual",
+          "detail": "not applicable at this width",
+          "category": "browser"
+        },
+        {
+          "name": "week_content_width",
+          "status": "pass",
+          "detail": "actual 1120px / max 1120px",
+          "category": "browser"
+        },
+        {
+          "name": "week_map_width",
+          "status": "pass",
+          "detail": "actual 452px / max 500px",
+          "category": "browser"
+        },
+        {
+          "name": "week_title_size",
+          "status": "pass",
+          "detail": "actual 44px / allowed 40-44px",
+          "category": "browser"
+        },
+        {
+          "name": "javascript_errors",
+          "status": "pass",
+          "detail": "0 uncaught exception(s)",
+          "category": "browser"
+        },
+        {
+          "name": "visual_layout",
+          "status": "manual",
+          "detail": "review the saved full-page screenshot",
+          "category": "browser"
+        }
+      ],
+      "screenshot": "verification-screenshots/current/a-week-1440.png",
+      "screenshot_size": {
+        "width": 1425,
+        "height": 8198
+      }
+    }
+  ],
+  "static": {
+    "html_pages": 35,
+    "broken_internal_links": [],
+    "missing_internal_anchors": [],
+    "broken_image_references": [],
+    "seo_missing": []
+  }
+}

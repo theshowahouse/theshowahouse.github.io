@@ -1520,17 +1520,17 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
 
 /* A Week in Japan */
 .week-page{background:var(--paper2)}
-.week-hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(420px,.92fr);min-height:calc(100vh - 82px);background:var(--paper)}
-.week-hero__image{display:flex;min-height:720px;align-items:center;overflow:hidden;padding:clamp(8px,1.4vw,22px);background:#eee7dc}
+.week-hero{display:grid;grid-template-columns:minmax(0,500px) minmax(0,1fr);width:calc(100% - 48px);max-width:1120px;margin-inline:auto;background:var(--paper)}
+.week-hero__image{display:flex;min-height:0;align-items:center;overflow:hidden;padding:24px;background:#eee7dc}
 .week-hero__image img{width:100%;height:100%;object-fit:cover;object-position:center}
-.week-hero__map{width:100%;height:auto}
+.week-hero__map{width:100%;max-width:500px;height:auto;margin-inline:auto}
 .week-hero__map .area-map-city text{font-size:34px}
 .week-hero__map .area-map-city--minor text{font-size:27px}
 .week-hero__map .area-map-home-name{font-size:34px}
 .week-hero__map .area-map-home-place{font-size:16px}
-.week-hero__copy{align-self:center;padding:80px clamp(44px,6vw,100px)}
+.week-hero__copy{align-self:center;padding:56px 48px 64px}
 .week-hero__copy .eyebrow{margin:0 0 22px;color:var(--wood)}
-.week-hero h1{max-width:650px;margin:0;font-family:var(--serif);font-size:clamp(50px,5.8vw,88px);font-weight:500;line-height:.98;letter-spacing:-.035em}
+.week-hero h1{max-width:650px;margin:0;font-family:var(--serif);font-size:44px;font-weight:500;line-height:1.04;letter-spacing:-.025em}
 .week-hero__subtitle{max-width:520px;margin:25px 0 42px;color:var(--wood);font-family:var(--serif);font-size:clamp(21px,2vw,30px);line-height:1.35}
 .week-intro{max-width:580px;color:#51483f;font-family:var(--serif);font-size:17px;line-height:1.85}
 .week-intro p{margin:0 0 15px}
@@ -1569,7 +1569,7 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
 .week-cta p{margin:0 0 30px;color:#c7b9aa;font-family:var(--serif);font-size:16px}
 
 @media(max-width:900px){
-  .week-hero{grid-template-columns:1fr;min-height:0}
+  .week-hero{grid-template-columns:1fr;width:calc(100% - 32px)}
   .week-hero__image{min-height:0;padding:18px 2.5vw}
   .week-hero__image img{height:auto;max-height:none;object-fit:contain}
   .week-hero__copy{padding:68px 8vw 82px}
@@ -1583,7 +1583,7 @@ body:has(.floor-plan-dialog[open]){overflow:hidden}
 @media(max-width:560px){
   .week-hero__copy{padding:55px 6.5vw 68px}
   .week-hero__image{padding:10px 1.5vw}
-  .week-hero h1{font-size:49px}
+  .week-hero h1{font-size:40px}
   .week-hero__subtitle{margin:20px 0 32px;font-size:22px}
   .week-intro{font-size:16px;line-height:1.78}
   .week-itinerary{padding:68px 6.5vw 35px}
@@ -1657,7 +1657,7 @@ h2.eyebrow{margin:0;font-family:var(--sans);font-size:11.5px;line-height:1.4;let
 
 /* Homepage content-width and image-size limits */
 @media(min-width:901px){
-  .stay-essentials,.house-grid,.tour-plan,.seasons,.hosts,.hirakata,.night-cta{
+  .stay-essentials,.house-grid,.tour-plan,.seasons,.hosts,.hirakata{
     width:calc(100% - 48px);
     max-width:1120px;
     margin-inline:auto;
@@ -1699,7 +1699,7 @@ h2.eyebrow{margin:0;font-family:var(--sans);font-size:11.5px;line-height:1.4;let
 }
 
 @media(max-width:900px){
-  .stay-essentials,.house-grid,.tour-plan,.seasons,.hosts,.hirakata,.night-cta{
+  .stay-essentials,.house-grid,.tour-plan,.seasons,.hosts,.hirakata{
     width:calc(100% - 32px);
     max-width:1120px;
     margin-inline:auto;
@@ -1717,3 +1717,5 @@ h2.eyebrow{margin:0;font-family:var(--sans);font-size:11.5px;line-height:1.4;let
   .night-cta,.night-copy--button-only{min-height:360px}
   .home-journal-grid,.home-journal-more,.home-review-grid{max-width:1120px}
 }
+
+.night-cta{width:100%;max-width:none;margin-inline:0}
