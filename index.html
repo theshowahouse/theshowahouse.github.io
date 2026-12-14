@@ -213,6 +213,11 @@ Supporting principles:
     id="top"
   >
 
+    <a class="site-brand site-brand--hero" href="/" aria-label="The Showa House — Home">
+      <img class="site-logo" src="assets/showa-house-logo.webp" alt="" width="512" height="512" />
+      <span>The Showa House</span>
+    </a>
+
     <button
       class="menu-button"
       aria-controls="nav-panel"
@@ -1119,7 +1124,7 @@ Supporting principles:
 
     <!-- Final booking link -->
 
-    <section class="night-cta" aria-label="Continue from the Home page">
+    <section class="night-cta night-cta--site" aria-labelledby="home-night-title">
       <img
         src="assets/night.webp"
         alt="Night view over Hirakata"
@@ -1129,55 +1134,44 @@ Supporting principles:
         decoding="async"
       />
 
-      <div class="night-overlay"></div>
+      <div class="night-overlay" aria-hidden="true"></div>
 
-      <div class="night-copy night-copy--button-only">
-        <div class="access-cta-actions">
-          <a class="access-home-link secondary-dark-cta" href="#top">Back to top</a>
-          <a
-            class="button light"
-            href="https://www.airbnb.jp/rooms/9668171"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="View on Airbnb, opens in a new tab"
-          >
-            View on Airbnb
-            <span aria-hidden="true">↗</span>
-          </a>
-        </div>
+      <div class="night-copy site-night-copy">
+        <h2 id="home-night-title">A home to remember.</h2>
+        <p>Experience life in a Showa-era Japanese home.</p>
+        <a
+          class="button"
+          href="https://www.airbnb.jp/rooms/9668171"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View on Airbnb, opens in a new tab"
+          data-button-location="home_night_cta"
+        >
+          View on Airbnb
+          <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </section>
 
   </main>
 
-  <footer class="footer">
-
-    <div>
-
-      <strong>
-        The Showa House
-      </strong>
-
-      <span>
-        Hirakata, Osaka, Japan
-      </span>
-
+  <footer class="footer footer--site">
+    <div class="footer-site-main">
+      <div class="footer-identity">
+        <img class="footer-logo" src="assets/showa-house-logo.webp" alt="" width="512" height="512" loading="lazy" decoding="async" />
+        <div>
+          <strong>The Showa House</strong>
+          <span>Hirakata, Osaka, Japan</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+      </div>
     </div>
-
-    <p>
-      A home to remember. A place to experience everyday Japan.
-    </p>
-
-    <div class="footer-links">
-
-      <a href="#top">
-        Back to top ↑
-      </a>
-
+    <div class="footer-site-meta">
+      <div class="footer-registration"><span>Registered under Japan's Private Lodging Business Act</span><span>Registration No. M270044707</span></div>
+      <small>© The Showa House</small>
     </div>
-
-    <div class="footer-registration"><span>Registered under Japan's Private Lodging Business Act</span><span>Registration No. M270044707</span></div><small>© The Showa House</small>
-
   </footer>
 
   <script src="script.js"></script>
