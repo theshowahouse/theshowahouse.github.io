@@ -380,24 +380,87 @@ Supporting principles:
     </section>
 
     <section class="stay-essentials" aria-labelledby="stay-essentials-title">
+      <svg class="stay-icon-symbols" aria-hidden="true" focusable="false">
+        <defs>
+          <symbol id="stay-icon-house" viewBox="0 0 24 24">
+            <path d="M3 11.5 12 4l9 7.5" />
+            <path d="M5.5 10v10h13V10" />
+            <path d="M9.5 20v-6h5v6" />
+          </symbol>
+          <symbol id="stay-icon-guests" viewBox="0 0 24 24">
+            <circle cx="8" cy="8" r="3" />
+            <circle cx="16" cy="8" r="3" />
+            <path d="M2.5 20c.4-4 2.2-6 5.5-6s5.1 2 5.5 6" />
+            <path d="M10.5 16.2c1.2-1.5 3-2.2 5.5-2.2 3.3 0 5.1 2 5.5 6" />
+          </symbol>
+          <symbol id="stay-icon-bedding" viewBox="0 0 24 24">
+            <path d="M3 8v12M21 8v12M3 18h18" />
+            <path d="M3 9h18v7H3z" />
+            <path d="M6 10.5h5v3H6z" />
+          </symbol>
+          <symbol id="stay-icon-kitchen-wifi" viewBox="0 0 24 24">
+            <path d="M2.5 12h10v5.5a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2z" />
+            <path d="M1.5 12h12M5 9.5h5" />
+            <path d="M15 9a5.5 5.5 0 0 1 7 0M16.8 11.8a3 3 0 0 1 3.4 0" />
+            <circle cx="18.5" cy="14.5" r=".8" />
+          </symbol>
+          <symbol id="stay-icon-walk" viewBox="0 0 24 24">
+            <circle cx="13" cy="4" r="2" />
+            <path d="m11.5 7-2.7 5 3.5 2.2 2.2 5.8" />
+            <path d="m10 10 4.2 2 2-3M9 12l-3.5 6.5M12.3 14.2l-2.8 5.3" />
+          </symbol>
+          <symbol id="stay-icon-train" viewBox="0 0 24 24">
+            <rect x="5" y="3" width="14" height="16" rx="3" />
+            <path d="M8 6h8M7.5 9h9v4h-9zM8 22l2-3M16 22l-2-3" />
+            <circle cx="9" cy="16" r="1" />
+            <circle cx="15" cy="16" r="1" />
+          </symbol>
+          <symbol id="stay-icon-chair" viewBox="0 0 24 24">
+            <path d="M6 11V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v4" />
+            <path d="M6 10H4.5A2.5 2.5 0 0 0 2 12.5V17h20v-4.5a2.5 2.5 0 0 0-2.5-2.5H18" />
+            <path d="M5 17v3M19 17v3" />
+          </symbol>
+          <symbol id="stay-icon-cookware" viewBox="0 0 24 24">
+            <path d="M4 10h14v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" />
+            <path d="M2.5 10h17M8 7.5h6M20 12h2v4h-2" />
+          </symbol>
+        </defs>
+      </svg>
+
       <div class="stay-essentials-heading">
         <p class="eyebrow">STAY ESSENTIALS</p>
-        <h2 id="stay-essentials-title">A quiet home of your own.</h2>
+        <h2 id="stay-essentials-title">Room for four. Reserved for two.</h2>
         <p class="stay-essentials-intro">
-          Stay in a private Showa-era Japanese home and settle into the everyday
-          rhythm of Japan. Cook a simple meal, rest on tatami, explore the quiet
-          neighborhood, and make the house your own for a few days.
+          Our house has enough space for four guests, but we intentionally
+          welcome only one or two. With a separate bedroom, living room, and
+          kitchen, you can sleep, relax, and cook in your own space — just as
+          you would at home.
         </p>
+
+        <ul class="stay-space-list" aria-label="Separate spaces in the house">
+          <li>
+            <svg class="stay-icon" aria-hidden="true" focusable="false"><use href="#stay-icon-bedding"></use></svg>
+            <span>Bedroom</span>
+          </li>
+          <li>
+            <svg class="stay-icon" aria-hidden="true" focusable="false"><use href="#stay-icon-chair"></use></svg>
+            <span>Living room</span>
+          </li>
+          <li>
+            <svg class="stay-icon" aria-hidden="true" focusable="false"><use href="#stay-icon-cookware"></use></svg>
+            <span>Kitchen</span>
+          </li>
+        </ul>
       </div>
 
       <div class="stay-essentials-details">
         <ul class="stay-essentials-list">
-          <li>Entire private house for one group</li>
-          <li>For one or two guests</li>
-          <li>Tatami rooms with futon bedding</li>
-          <li>Kitchen and Wi-Fi</li>
-          <li>About a 10-minute walk from Keihan Kuzuha Station</li>
-          <li>Easy train access to Kyoto and Osaka</li>
+          <li><svg class="stay-icon" aria-hidden="true" focusable="false"><use href="#stay-icon-house"></use></svg><span>Entire private house for one group</span></li>
+          <li><svg class="stay-icon" aria-hidden="true" focusable="false"><use href="#stay-icon-guests"></use></svg><span>For one or two guests</span></li>
+          <li><svg class="stay-icon" aria-hidden="true" focusable="false"><use href="#stay-icon-bedding"></use></svg><span>Tatami rooms with futon bedding</span></li>
+          <li><svg class="stay-icon" aria-hidden="true" focusable="false"><use href="#stay-icon-kitchen-wifi"></use></svg><span>Kitchen and Wi-Fi</span></li>
+          <li><svg class="stay-icon" aria-hidden="true" focusable="false"><use href="#stay-icon-walk"></use></svg><span>About a 10-minute walk from Keihan Kuzuha Station</span></li>
+          <li><svg class="stay-icon" aria-hidden="true" focusable="false"><use href="#stay-icon-train"></use></svg><span>Easy train access to Kyoto and Osaka</span></li>
         </ul>
 
         <div class="stay-essentials-actions">
@@ -689,8 +752,9 @@ Supporting principles:
 
         <p>
           Enjoy a traditional Japanese house with a six-tatami living room, a
-          four-and-a-half-tatami bedroom, a kitchen, a separate toilet, and a
-          shower room.
+          four-and-a-half-tatami bedroom, and a separate kitchen, along with a
+          separate toilet and shower room. The bedroom, living room, and kitchen
+          remain distinct spaces, so each part of your stay has its own place.
         </p>
 
       </div>
