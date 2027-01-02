@@ -130,6 +130,23 @@ const buildSubpageClosing = () => {
 
 buildSubpageClosing();
 
+const footerIdentity = document.querySelector('.footer--site .footer-identity');
+const footerLogo = footerIdentity?.querySelector('.footer-logo');
+const footerName = footerIdentity?.querySelector('strong');
+
+if (footerLogo && footerName) {
+  const logoLink = document.createElement('a');
+  logoLink.href = '/';
+  logoLink.setAttribute('aria-label', 'The Showa House — Home');
+  footerLogo.replaceWith(logoLink);
+  logoLink.append(footerLogo);
+
+  const nameLink = document.createElement('a');
+  nameLink.href = '/';
+  nameLink.textContent = footerName.textContent.trim();
+  footerName.replaceChildren(nameLink);
+}
+
 const getAirbnbButtonLocation = (link) => {
   if (link.dataset.buttonLocation) return link.dataset.buttonLocation;
   if (link.closest('.nav-panel')) return 'navigation';
